@@ -1,0 +1,125 @@
+{
+  "dili": {
+    "roc_auc": 0.72,
+    "roc_std": 0.138,
+    "pr_auc": 0.64,
+    "pr_std": 0.163,
+    "brier": 0.191,
+    "ece": 0.055,
+    "accuracy": 0.741,
+    "samples": 112,
+    "fold_count": 5,
+    "positive_rate": 0.357,
+    "split": "5-Fold Bemis-Murcko Scaffold CV",
+    "source": "Seed CSV (data/raw/toxicity.csv)",
+    "tier": "Tabular Ensemble",
+    "backend": "TREES + LOGISTIC",
+    "branches": {
+      "xgboost": {
+        "roc_auc": 0.609,
+        "pr_auc": 0.462,
+        "brier": 0.246,
+        "weight": 0.0
+      },
+      "trees": {
+        "roc_auc": 0.678,
+        "pr_auc": 0.559,
+        "brier": 0.212,
+        "weight": 0.4202
+      },
+      "logistic": {
+        "roc_auc": 0.736,
+        "pr_auc": 0.669,
+        "brier": 0.196,
+        "weight": 0.5798
+      }
+    },
+    "weights": {
+      "xgboost": 0.0,
+      "trees": 0.4202,
+      "logistic": 0.5798
+    }
+  },
+  "herg": {
+    "roc_auc": 0.957,
+    "roc_std": 0.033,
+    "pr_auc": 0.883,
+    "pr_std": 0.074,
+    "brier": 0.072,
+    "ece": 0.043,
+    "accuracy": 0.911,
+    "samples": 112,
+    "fold_count": 5,
+    "positive_rate": 0.25,
+    "split": "5-Fold Bemis-Murcko Scaffold CV",
+    "source": "Seed CSV (data/raw/toxicity.csv)",
+    "tier": "Tabular Ensemble",
+    "backend": "XGBOOST + LOGISTIC",
+    "branches": {
+      "xgboost": {
+        "roc_auc": 0.935,
+        "pr_auc": 0.857,
+        "brier": 0.085,
+        "weight": 0.2413
+      },
+      "trees": {
+        "roc_auc": 0.961,
+        "pr_auc": 0.92,
+        "brier": 0.079,
+        "weight": 0.0
+      },
+      "logistic": {
+        "roc_auc": 0.954,
+        "pr_auc": 0.855,
+        "brier": 0.075,
+        "weight": 0.7587
+      }
+    },
+    "weights": {
+      "xgboost": 0.2413,
+      "trees": 0.0,
+      "logistic": 0.7587
+    }
+  },
+  "ames": {
+    "roc_auc": 0.911,
+    "roc_std": 0.028,
+    "pr_auc": 0.857,
+    "pr_std": 0.065,
+    "brier": 0.073,
+    "ece": 0.052,
+    "accuracy": 0.92,
+    "samples": 112,
+    "fold_count": 5,
+    "positive_rate": 0.223,
+    "split": "5-Fold Bemis-Murcko Scaffold CV",
+    "source": "Seed CSV (data/raw/toxicity.csv)",
+    "tier": "Tabular Ensemble",
+    "backend": "TREES + LOGISTIC",
+    "branches": {
+      "xgboost": {
+        "roc_auc": 0.862,
+        "pr_auc": 0.736,
+        "brier": 0.109,
+        "weight": 0.0
+      },
+      "trees": {
+        "roc_auc": 0.915,
+        "pr_auc": 0.852,
+        "brier": 0.084,
+        "weight": 0.2589
+      },
+      "logistic": {
+        "roc_auc": 0.909,
+        "pr_auc": 0.854,
+        "brier": 0.076,
+        "weight": 0.7411
+      }
+    },
+    "weights": {
+      "xgboost": 0.0,
+      "trees": 0.2589,
+      "logistic": 0.7411
+    }
+  }
+}

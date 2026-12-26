@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+venv/
+.env
+.streamlit/secrets.toml
+.agents/
+.DS_Store
+data/raw/*.csv
+!data/raw/toxicity.csv
+data/*.npz
+data/*.jsonl
+data/manifest.json
+models/*.joblib
+models/*_graph_*
+models/*_transformer_*
