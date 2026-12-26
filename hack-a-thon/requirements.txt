@@ -1,0 +1,25 @@
+# Core app & UI
+streamlit>=1.36.0
+plotly>=5.22.0
+matplotlib>=3.8.0
+
+# Chemistry & descriptors
+rdkit>=2023.9.5
+
+# Data & scientific computing
+numpy>=1.26.0
+pandas>=2.1.0
+scipy>=1.11.0
+joblib>=1.3.0
+
+# Machine learning & explainability
+scikit-learn>=1.4.0
+xgboost>=2.0.0
+shap>=0.45.0
+
+# Optional: full external datasets & graph neural network
+# Recommended on Python 3.10-3.12 (install separately if desired):
+# PyTDC>=0.4.1
+# deepchem>=2.8.0
+# torch>=2.2.0
+# torch-geometric>=2.5.0
